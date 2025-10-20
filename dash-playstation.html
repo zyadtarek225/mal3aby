@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/dash-style.css">
+</head>
+<body style="background-image:url(images/green\ 3.jpg);">
+    <!--nav start-->
+    <nav class=" navbar navbar-expand-lg ">
+        <div class="container-fluid">
+          <a class="navbar-brand ml-2 p-2" href="#"><img src="images/football-sticker.png" width="40px" height="40px"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+              <li class="nav-item ">
+                <a class="nav-link" aria-current="page" style="color: rgb(145, 138, 138);" href="dashbord.html">Dash board </a>
+              </li>
+              
+              <li class="nav-item nav-word" >
+                <a href="index.html" class="nav-link nav-word ">Home</a>
+              </li>
+            </ul>
+            <a href="book-football.html" class="link-info link-offset-2 link-underline-opacity-0 link-underline-opacity-10%-hover p-2"><b></b></a>       
+            <a href="book-padel.html" class="link-info link-offset-2 link-underline-opacity-0 link-underline-opacity-10%-hover p-2"><b></b></a>       
+            <a href="book-playstation.html" class="link-info link-offset-2 link-underline-opacity-0 link-underline-opacity-10%-hover p-2"><b>playstation page</b></a>       
+
+          </div>
+        </div>
+      </nav>
+    
+    <!--nav end-->
+       
+  
+        <!-- output table 1 start-->
+      <!-- output table 2 start-->
+      <table style="margin-top: 20px; margin-bottom: 20px;">
+        <tr>
+          <thead>
+            <h4 class="text-center">Reservations user Playstation schedule</h4>
+          <th>Name of stadium</th>
+          <th>Sport</th>
+          <th>city</th>
+          <th>Mobile </th>
+          <th>avilable From</th>
+          <th>avilable To</th>
+         </thead>
+        </tr>
+        <tbody id="tbody_ps">
+          <script src="js/playstation-show.js"></script>
+      </tbody>
+        
+      </table>
+      <!--output table 2 end-->
+      <!--output table 1 end-->
+       <!--playstation table start-->
+       <div class="main p-2">
+        <div class="text-center">
+          <form id="form_sport">
+            <form action="" id="form_sport" >
+              <table class="table">
+                <thead>
+                  <h4 class="table-tittle">Add Reservations time</h4>
+                  <tr>
+                    <th scope="col">Name of stadium</th>
+                    <th scope="col">Sport</th>
+                    <th scope="col">City</th>
+                    <th scope="col">Book From</th>
+                    <th scope="col">To</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td scope="row"><input type="text" class="form-control" placeholder="Name of stadium" style="border: none;" required id="Name_stadium"></td>
+                    <td><input type="text" class="form-control" value="PlayStation" style="border: none;" required disabled id="sport"></td>
+                    <td><input type="text" class="form-control" value="Maadi" style="border: none;" required disabled id="City"></td>
+                    <td><input type="time" class="form-control" placeholder="Book From" style="border: none;" required id="Book_From"></td>
+                    <td><input type="time" class="form-control" placeholder="To" style="border: none;" required id="Book_to"></td>
+                    <td><input type="submit" class="btn btn-secondary" id="submit"></td>
+                  </tr>
+                </tbody>
+              </table>
+            </form>
+
+    </div>
+   </div>
+      <!--playstation table end-->
+      
+   
+       <!--footer start-->
+    <footer class="position-fixed bottom-0 end-0 start-0">
+        <small>
+          Copyright © 2024 Football History Archives. All Rights Reserved.
+        </small>
+      </footer>
+      <!--footer end-->
+      <script src="js/admin_playstation.js"></script>
+</body>
+</html>

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/home-style.css">
+    <link rel="stylesheet" href="css/login.css">
+
+</head>
+<body style="background-image:url(images/green\ 3.jpg);">
+    
+    <!--nav start-->
+    <nav class=" navbar navbar-expand-lg ">
+        <div class="container-fluid">
+          <a class="navbar-brand ml-2 p-2" href="#"><img src="images/football-sticker.png" width="40px" height="40px"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+              <li class="nav-item  ">
+                <a class="nav-link nav-word" aria-current="page" href="#" data-bs-toggle="modal" data-bs-target="#login-admin-modal" style="color: wheat; ">Admin</a>
+              </li>
+              <li class="nav-item nav-word">
+                <a class="nav-link nav-word " aria-disabled="true"></a>
+              </li>
+            </ul>
+            
+          </div>
+        </div>
+      </nav>
+    
+    <!--nav end-->
+    <!--login form start-->
+    <div class="login-container" style=" background-color: #00000077; text-align: center; margin: 100px auto; width: 50%;">
+      <h3 style="color: azure; font-family:Georgia, 'Times New Roman', Times, serif;"><b>Login</b></h3>
+      <form id="loginForm">
+          <div class="input-group" style="margin-bottom:10px;">
+              <input type="text" class="form-control" id="username" name="username" placeholder="username" required>
+          </div>
+          <div class="input-group" style=" margin-bottom: 2px;">
+              <input type="password" class="form-control "  id="password" name="password" placeholder="password" required>
+          </div>
+          <div class="text-center" style="margin-top: 20px; color: azure;">
+              if you don't have email ,
+              <a href="#" class="link-success link-offset-2 link-underline-opacity-0 link-underline-opacity-10%-hover p-2" data-bs-toggle="modal" data-bs-target="#signup-modal"><b>SignUp</b></a>
+          <div class="text-center"> 
+              
+                  <button type="submit" class="btn btn-primary" style="width: 40%;" id="submit">login</button>
+          </div>
+         
+      </form>
+  </div>
+    <!--login form end-->
+
+<!--signup modal start-->
+ <!--sign up start-->
+ <div class="modal modal-form" id="signup-modal" tabindex="-1" data-bs-backdrop="static" data-bs-keyboard="false"  aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><b>Sign up</b></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+          <form class="row g-3 needs-validation" novalidate id="form_sign">
+              <div class="col-md-6">
+                <label for="validationCustom01" class="form-label" >User Name</label>
+                <input type="text" class="form-control" id="User_Name_sign" placeholder="User Name" >
+                <div class="valid-feedback">
+                  Looks good!
+                </div>
+              </div>
+              
+              <div class="col-md-6">
+                <label for="validationCustom01" class="form-label" >Password</label>
+                <input type="password" class="form-control" id="Password_sign" placeholder="Password">
+                <div class="valid-feedback">
+                  Looks good!
+                </div>
+              </div> 
+
+
+              <div class="col-md-6">
+                <label for="validationCustom03" class="form-label" >Mobile</label>
+                <input type="text" class="form-control" id="Mobile" placeholder="Mobile" >
+                <div class="invalid-feedback">
+                  Please provide a valid city.
+                </div>
+              </div>
+              <div class="col-md-6">
+                  <label for="validationCustom05" class="form-label" >City</label>
+                  <input type="text" class="form-control" id="City" placeholder="City" >
+                  <div class="invalid-feedback">
+                    Please provide a phone number.
+                  </div>
+                </div>
+              
+              <div class="col-12">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="invalidCheck" >
+                  <label class="form-check-label" for="invalidCheck">
+                    Agree to terms and conditions
+                  </label>
+                  <div class="invalid-feedback">
+                    You must agree before submitting.
+                  </div>
+                </div>
+              </div>
+              
+            </form>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="submit" class="btn btn-primary" id="sign">Sign up</button>
+      </div>
+    </div>
+  </div>
+</div>
+  <!--sign up end-->
+
+<!--signup modal end-->
+
+ <!--login-admin start-->
+ <div class="modal modal-form" id="login-admin-modal" tabindex="-1"  data-bs-backdrop="static" data-bs-keyboard="false"  aria-labelledby="staticBackdropLabel" aria-hidden="true" >
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><b>Admin Login</b></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body my-3">
+        <form id="adminForm">
+        <div class="row">
+          <div class="col">
+            <input type="text" id="mobile"  name="mobile" class="form-control text-center" placeholder="Mobile"  required >
+          </div>           
+        </div>
+        <div class="modal-footer">
+        
+        <button type="submit" class="btn btn-primary" id="admin"><b>Login</b></button>
+      </div>
+      </form>
+      </div>
+      
+      
+    </div>
+  
+  </div>
+</div>
+   <!--login-admin end-->
+
+   <script src="js/Login.js"></script>
+   <script src="js/admin_login.js"></script>
+    <script src="js/bootstrap.min.js"></script>
+   <script src="js/Sign_up.js"></script>
+</body>
+</html>

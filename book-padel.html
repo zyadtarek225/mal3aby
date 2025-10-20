@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/book-style.css">
+    <link rel="stylesheet" href="css/home-style.css">
+
+    
+</head>
+<body style="background-image:url(images/green\ 3.jpg);">
+    <!--nav start-->
+    <nav class=" navbar navbar-expand-lg ">
+        <div class="container-fluid">
+          <a class="navbar-brand ml-2 p-2" href="#"><img src="images/football-sticker.png" width="40px" height="40px"></a>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+          <div class="collapse navbar-collapse" id="navbarSupportedContent">
+            <ul class="navbar-nav me-auto mb-2 mb-lg-0 ">
+              <li class="nav-item ">
+                <a class="nav-link nav-word" aria-current="page" href="#"></a>
+              </li>
+              <li class="nav-item nav-word">
+                <a class="nav-link nav-word " href="index.html" aria-disabled="true"> Home </a>
+              </li>
+            </ul>
+            <ul class="navbar-nav  mb-2 mb-lg-0 ">
+              <li class="nav-item nav-word">
+                <a class="nav-link nav-word  " aria-disabled="true" data-bs-toggle="modal" data-bs-target="#cancel-modal" ><i class="fa-solid fa-envelope" >Cancel booking</a>
+                </li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+      <!--nav end-->
+<!--- cancel booking start-->
+<div class="modal modal-form" id="cancel-modal" tabindex="-1"  data-bs-backdrop="static" data-bs-keyboard="false"  aria-labelledby="staticBackdropLabel" aria-hidden="true" >
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title"><b>Cancel booking</b></h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body my-1">
+        <div class="row">
+          <form id="cancel_form">
+            <div class="col-12 text-center">
+             <p>please type your mobile to cancel your Booking</p>
+          </div>
+          <div class="col-12">
+            <input class="form-control text-center" type="text" placeholder="Mobile" id="mobile" >
+          </div>  
+        </div>
+      </div>
+      <div class="modal-footer">
+        <div class="mt-3">
+          <button type="submit" class="btn btn-danger" id="cancelButton">Cancel Booking</button>
+       </div>
+      </form>
+      </div>
+    </div>
+  </div>
+</div>
+ <!--cancel booking end-->
+    <!-- output table start-->
+
+      <div class="text-center">
+        <h4 class="table-tittle">time Schedule</h4>
+       </div>
+      <table style="margin-top: 20px;">
+        
+        <tr>
+          <thead>
+          <th>Name of stadium</th>
+          <th>Sport</th>
+          <th>city</th>
+          <th>avilable From</th>
+          <th>avilable To</th>
+          </thead>
+        </tr>
+        <tbody id="admin">
+          <script src="js/admin_padel_show.js"></script>
+      </tbody>
+        
+      </table>
+      <!--output table end-->
+
+       <!--table start-->
+       <div class="main p-5">
+        <div class="text-center">
+          <form action="" id="form_sport">
+        <table class="table">
+          <thead>
+            <h4 class="table-tittle">Complete this Form For Booking</h4>
+            <tr>
+              <th scope="col">Name of stadium</th>
+              <th scope="col">Sport</th>
+              <th scope="col">City</th>
+              <th scope="col">Mobile</th>
+              <th scope="col">Book From</th>
+              <th scope="col">To</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td scope="row"><input type="text" class="form-control" placeholder="Name of stadium" style="border: none;" required id="Name_stadium"></td>
+              <td><input type="text" class="form-control" value="Padel" style="border: none;" disabled required  id="sport"></td>
+              <td><input type="text" class="form-control" value="Maadi" style="border: none;" disabled required  id="City"></td>
+              <td><input type="text" class="form-control" placeholder="Mobile" style="border: none;" required id="Mobile"></td>
+              <td><input type="time" class="form-control" placeholder="Book From" style="border: none;" required id="Book_From"></td>
+              <td><input type="time" class="form-control" placeholder="To" style="border: none;" required id="Book_to"></td>
+              <td><input type="submit" class="btn btn-secondary" id="submit"></td>
+            </tr>
+          </tbody>
+        </table>  
+        </form>
+    </div>
+   </div>
+      <!--table end-->
+
+       <!-- output table start-->
+
+ 
+      <!--output table end-->
+
+       <!--footer start-->
+    <footer class="position-fixed bottom-0 end-0 start-0">
+        <small>
+          Copyright © 2024 Football History Archives. All Rights Reserved.
+        </small>
+      </footer>
+      <!--footer end-->
+ <script src="js/bootstrap.min.js"></script>
+<script src="js/book-padel.js"></script>
+<script src="js/cancel_booking_padel.js"></script>
+</body>
+</html>
